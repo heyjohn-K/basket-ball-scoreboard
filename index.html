@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.cdnfonts.com/css/cursed-timer-ulil" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h3>HOME</h3>
+                <h3 id="scoreHome">0</h3>
+                <button onclick="add1(); leadingTeam()" class="add" id="plus1Home">+1</button>
+                <button onclick="add2(); leadingTeam()" class="add" id="plus2Home">+2</button>
+                <button onclick="add3(); leadingTeam()" class="add" id="plus2Home">+3</button>
+                <div class="fauls">
+                    <button onclick="addHomefaul()" id="homeFaulsBtn">Fauls</button>
+                    <h3 class="faulCount" id="homeFauls">0</h3>
+                </div>
+            </div>
+            <div>
+                <h3>GUEST</h3>
+                <h3 id="scoreAway">0</h3>
+                <button onclick="add1Away(); leadingTeam() " class="add" id="plus1Away">+1</button>
+                <button onclick="add2Away(); leadingTeam()" class="add" id="plus1Away">+2</button>
+                <button onclick="add3Away(); leadingTeam()" class="add" id="plus1Away">+3</button>
+                <div class="fauls">
+                    <button onclick="addAwayfaul()" id="awayFaulsBtn">Fauls</button>
+                    <h3 id="awayFauls" class="faulCount">0</h3>
+                </div>
+            </div>
+        </div>
+        <div class="extras">
+            <p id="period">Period<p>
+            <h3 id="periodScreen">---<h3>
+            <button onclick="select1Period()" class="periodbtn" id="first">1st</button>
+            <button onclick="select2Period()" class="periodbtn" id="second">2nd</button>
+            <button onclick="select3Period()" class="periodbtn" id="third">3rd</button>
+            <button onclick="select4Period()" class="periodbtn" id="fourth">4th</button>
+            <p id="lead">No Buskets</p> 
+            <button class="newGamebtn" onclick="startGame()">New Game</button>           
+        </div>
+        
+        <script src="index.js"></script>
+    </body>
+</html>
